@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Concepts Demo</title>
+
+  <!-- Responsive Design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial;
+      margin: 20px;
+    }
+
+    /* Responsive Layout */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      flex: 1 1 300px;
+      padding: 20px;
+      margin: 10px;
+      background-color: lightblue;
+      text-align: center;
+    }
+
+    /* Progress Bar */
+    .progress {
+      width: 100%;
+      background-color: #ddd;
+    }
+
+    .progress-bar {
+      width: 50%;
+      height: 20px;
+      background-color: green;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>HTML Concepts Demo</h1>
+
+  <!-- Responsive Page -->
+  <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+  </div>
+
+  <!-- Progress Bar -->
+  <h2>Progress Bar</h2>
+  <div class="progress">
+    <div class="progress-bar"></div>
+  </div>
+
+  <!-- Form with Validation -->
+  <h2>Form</h2>
+  <form>
+    
+    <!-- Input Field Validation -->
+    Name:
+    <input type="text" required minlength="3"><br><br>
+
+    Email:
+    <input type="email" required><br><br>
+
+    Age:
+    <input type="number" min="18" max="60" required><br><br>
+
+    <!-- Data Validation -->
+    Password:
+    <input type="password" pattern="[A-Za-z0-9]{6,}" 
+           title="Minimum 6 characters" required><br><br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
